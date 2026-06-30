@@ -1,0 +1,63 @@
+# Analysis options for PosePilot AI.
+#
+# Uses very_good_analysis as the base rule set (strictest community standard).
+# Project-specific overrides are documented below.
+
+include: package:very_good_analysis/analysis_options.yaml
+
+analyzer:
+  # Exclude generated files from analysis.
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/*.gen.dart"
+    - "lib/firebase_options.dart"
+    - "build/**"
+    - ".dart_tool/**"
+
+  errors:
+    # Treat missing return types as errors in production code.
+    missing_return: error
+    # Allow implicit dynamic for JSON deserialization edge cases.
+    strict_raw_type: warning
+
+  language:
+    strict-casts: true
+    strict-raw-types: true
+    strict-inference: true
+
+linter:
+  rules:
+    # ── Disabled Rules (with rationale) ──
+
+    # We use relative imports within the same feature module
+    # and package imports across features. This rule conflicts.
+    prefer_relative_imports: false
+
+    # Generated code (Riverpod, Freezed) uses patterns that
+    # trigger this rule. Disabled to avoid false positives.
+    one_member_abstracts: false
+
+    # GoRouter builders require inline functions that exceed
+    # the default line count for this rule.
+    lines_longer_than_80_chars: false
+
+    # We prefer explicit types in public APIs but allow
+    # inference in local variables for readability.
+    always_specify_types: false
+
+    # ── Enabled Rules (additions to very_good_analysis) ──
+
+    # Enforce consistent ordering of class members.
+    sort_constructors_first: true
+
+    # Prefer const constructors for immutable widgets.
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_const_literals_to_create_immutables: true
+
+    # Enforce documentation on public APIs.
+    public_member_api_docs: true
+
+    # Enforce trailing commas for better diffs.
+    require_trailing_commas: true
