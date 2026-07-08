@@ -3,9 +3,9 @@
 
 /// Base exception for all PosePilot application exceptions.
 ///
-/// Unlike [Failure] (which represents domain-level errors returned
+/// Unlike `Failure` (which represents domain-level errors returned
 /// by repositories), exceptions are thrown at the data layer and
-/// caught by repositories which convert them to [Failure] instances.
+/// caught by repositories which convert them to `Failure` instances.
 ///
 /// Uses Dart 3 sealed classes for exhaustive pattern matching in
 /// repository catch blocks.

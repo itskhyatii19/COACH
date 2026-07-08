@@ -90,7 +90,7 @@ class PPScaffold extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Widget content = body;
+    var content = body;
 
     if (applyPadding) {
       content = Padding(

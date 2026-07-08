@@ -258,8 +258,6 @@ abstract final class AppColors {
 
   /// Score gradient used in progress indicators and score arcs.
   static const scoreGradient = LinearGradient(
-    begin: Alignment.centerLeft,
-    end: Alignment.centerRight,
     colors: [scoreExcellent, scoreGood, scoreFair, scorePoor],
     stops: [0.0, 0.33, 0.66, 1.0],
   );
@@ -290,4 +288,134 @@ abstract final class AppColors {
     if (score >= 50) return scoreFair;
     return scorePoor;
   }
+
+  // ══════════════════════════════════════════════
+  // SEMANTIC FEEDBACK COLORS
+  // ══════════════════════════════════════════════
+
+  /// Success color — Green 500.
+  static const success = Color(0xFF10B981);
+
+  /// Text/icon on success surfaces.
+  static const onSuccess = Color(0xFFFFFFFF);
+
+  /// Light success container.
+  static const successContainer = Color(0xFFD1FAE5);
+
+  /// Text/icon on success container.
+  static const onSuccessContainer = Color(0xFF064E3B);
+
+  /// Warning color — Amber 500.
+  static const warning = Color(0xFFF59E0B);
+
+  /// Text/icon on warning surfaces.
+  static const onWarning = Color(0xFFFFFFFF);
+
+  /// Light warning container.
+  static const warningContainer = Color(0xFFFEF3C7);
+
+  /// Text/icon on warning container.
+  static const onWarningContainer = Color(0xFF78350F);
+
+  /// Info color — Blue 500.
+  static const info = Color(0xFF3B82F6);
+
+  /// Text/icon on info surfaces.
+  static const onInfo = Color(0xFFFFFFFF);
+
+  /// Light info container.
+  static const infoContainer = Color(0xFFDBEAFE);
+
+  /// Text/icon on info container.
+  static const onInfoContainer = Color(0xFF1E3A5F);
+
+  /// Disabled foreground color (text/icons).
+  static const disabled = Color(0xFF9CA3AF);
+
+  /// Disabled background/container color.
+  static const disabledContainer = Color(0xFFF3F4F6);
+
+  // ══════════════════════════════════════════════
+  // NEUTRAL PALETTE
+  // ══════════════════════════════════════════════
+
+  /// Neutral 50 — lightest grey.
+  static const neutral50 = Color(0xFFFAFAFA);
+
+  /// Neutral 100.
+  static const neutral100 = Color(0xFFF5F5F5);
+
+  /// Neutral 200.
+  static const neutral200 = Color(0xFFE5E5E5);
+
+  /// Neutral 300.
+  static const neutral300 = Color(0xFFD4D4D4);
+
+  /// Neutral 400.
+  static const neutral400 = Color(0xFFA3A3A3);
+
+  /// Neutral 500 — mid grey.
+  static const neutral500 = Color(0xFF737373);
+
+  /// Neutral 600.
+  static const neutral600 = Color(0xFF525252);
+
+  /// Neutral 700.
+  static const neutral700 = Color(0xFF404040);
+
+  /// Neutral 800.
+  static const neutral800 = Color(0xFF262626);
+
+  /// Neutral 900 — darkest grey.
+  static const neutral900 = Color(0xFF171717);
+
+  // ══════════════════════════════════════════════
+  // HIGH CONTRAST — WCAG AAA
+  // ══════════════════════════════════════════════
+
+  /// High-contrast text on light surface (7:1+ ratio).
+  static const highContrastText = Color(0xFF111827);
+
+  /// High-contrast text on dark surface (7:1+ ratio).
+  static const highContrastTextDark = Color(0xFFF9FAFB);
+
+  /// High-contrast border for focus indicators.
+  static const highContrastBorder = Color(0xFF1F2937);
+
+  /// High-contrast border for dark mode focus indicators.
+  static const highContrastBorderDark = Color(0xFFE5E7EB);
+
+  // ══════════════════════════════════════════════
+  // OPACITY CONSTANTS
+  // ══════════════════════════════════════════════
+
+  /// Full opacity — 100%.
+  static const double opacityFull = 1;
+
+  /// High opacity — 87% (primary text on surface).
+  static const double opacityHigh = 0.87;
+
+  /// Medium opacity — 60% (secondary text, icons).
+  static const double opacityMedium = 0.6;
+
+  /// Low opacity — 38% (disabled state).
+  static const double opacityLow = 0.38;
+
+  /// Faint opacity — 12% (surface tints, overlays).
+  static const double opacityFaint = 0.12;
+
+  /// Scrim opacity — 32% (modal overlays).
+  static const double opacityScrim = 0.32;
+
+  /// Hover overlay opacity — 8%.
+  static const double opacityHover = 0.08;
+
+  /// Press overlay opacity — 12%.
+  static const double opacityPress = 0.12;
+
+  /// Focus overlay opacity — 12%.
+  static const double opacityFocus = 0.12;
+
+  /// Drag overlay opacity — 16%.
+  static const double opacityDrag = 0.16;
 }

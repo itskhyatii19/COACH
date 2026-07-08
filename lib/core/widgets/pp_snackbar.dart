@@ -81,7 +81,7 @@ abstract final class PPSnackBar {
         ),
         backgroundColor: backgroundColor,
         behavior: SnackBarBehavior.floating,
-        shape: RoundedRectangleBorder(
+        shape: const RoundedRectangleBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
         ),
         duration: duration,
@@ -114,6 +114,6 @@ abstract final class PPSnackBar {
 
   /// Convenience method for info messages.
   static void info(BuildContext context, String message) {
-    show(context: context, message: message, type: PPSnackBarType.info);
+    show(context: context, message: message);
   }
 }

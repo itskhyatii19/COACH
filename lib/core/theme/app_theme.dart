@@ -19,7 +19,7 @@ abstract final class AppTheme {
 
   /// The light theme for PosePilot AI.
   static ThemeData get lightTheme {
-    final colorScheme = ColorScheme(
+    const colorScheme = ColorScheme(
       brightness: Brightness.light,
       primary: AppColors.primary,
       onPrimary: AppColors.onPrimary,
@@ -77,7 +77,7 @@ abstract final class AppTheme {
       scaffoldBackgroundColor: AppColors.surface,
 
       // ── Card ──
-      cardTheme: CardTheme(
+      cardTheme: const CardThemeData(
         elevation: AppDimensions.elevationLow,
         shape: RoundedRectangleBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
@@ -95,7 +95,7 @@ abstract final class AppTheme {
             double.infinity,
             AppDimensions.buttonHeightMedium,
           ),
-          shape: RoundedRectangleBorder(
+          shape: const RoundedRectangleBorder(
             borderRadius: AppDimensions.borderRadiusMedium,
           ),
           backgroundColor: AppColors.primary,
@@ -111,7 +111,7 @@ abstract final class AppTheme {
             double.infinity,
             AppDimensions.buttonHeightMedium,
           ),
-          shape: RoundedRectangleBorder(
+          shape: const RoundedRectangleBorder(
             borderRadius: AppDimensions.borderRadiusMedium,
           ),
           side: const BorderSide(color: AppColors.outline),
@@ -125,7 +125,7 @@ abstract final class AppTheme {
         style: TextButton.styleFrom(
           foregroundColor: AppColors.primary,
           textStyle: AppTypography.textTheme.labelLarge,
-          shape: RoundedRectangleBorder(
+          shape: const RoundedRectangleBorder(
             borderRadius: AppDimensions.borderRadiusMedium,
           ),
         ),
@@ -139,24 +139,24 @@ abstract final class AppTheme {
           horizontal: AppDimensions.spacing16,
           vertical: AppDimensions.spacing12,
         ),
-        border: OutlineInputBorder(
+        border: const OutlineInputBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
           borderSide: BorderSide.none,
         ),
-        enabledBorder: OutlineInputBorder(
+        enabledBorder: const OutlineInputBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
           borderSide: BorderSide.none,
         ),
-        focusedBorder: OutlineInputBorder(
+        focusedBorder: const OutlineInputBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
-          borderSide: const BorderSide(
+          borderSide: BorderSide(
             color: AppColors.primary,
             width: 2,
           ),
         ),
-        errorBorder: OutlineInputBorder(
+        errorBorder: const OutlineInputBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
-          borderSide: const BorderSide(color: AppColors.error),
+          borderSide: BorderSide(color: AppColors.error),
         ),
         hintStyle: AppTypography.textTheme.bodyMedium?.copyWith(
           color: AppColors.onSurfaceVariant,
@@ -196,7 +196,7 @@ abstract final class AppTheme {
       chipTheme: ChipThemeData(
         backgroundColor: AppColors.surfaceContainerLow,
         selectedColor: AppColors.primaryContainer,
-        shape: RoundedRectangleBorder(
+        shape: const RoundedRectangleBorder(
           borderRadius: AppDimensions.borderRadiusRound,
         ),
         side: BorderSide.none,
@@ -206,7 +206,7 @@ abstract final class AppTheme {
       // ── Snack Bar ──
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
-        shape: RoundedRectangleBorder(
+        shape: const RoundedRectangleBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
         ),
         backgroundColor: AppColors.inverseSurface,
@@ -216,7 +216,7 @@ abstract final class AppTheme {
       ),
 
       // ── Dialog ──
-      dialogTheme: DialogTheme(
+      dialogTheme: const DialogThemeData(
         elevation: AppDimensions.elevationHigh,
         shape: RoundedRectangleBorder(
           borderRadius: AppDimensions.borderRadiusXLarge,
@@ -252,7 +252,7 @@ abstract final class AppTheme {
 
   /// The dark theme for PosePilot AI.
   static ThemeData get darkTheme {
-    final colorScheme = ColorScheme(
+    const colorScheme = ColorScheme(
       brightness: Brightness.dark,
       primary: AppColors.darkPrimary,
       onPrimary: AppColors.darkOnPrimary,
@@ -307,7 +307,7 @@ abstract final class AppTheme {
 
       scaffoldBackgroundColor: AppColors.darkSurface,
 
-      cardTheme: CardTheme(
+      cardTheme: const CardThemeData(
         elevation: AppDimensions.elevationLow,
         shape: RoundedRectangleBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
@@ -324,7 +324,7 @@ abstract final class AppTheme {
             double.infinity,
             AppDimensions.buttonHeightMedium,
           ),
-          shape: RoundedRectangleBorder(
+          shape: const RoundedRectangleBorder(
             borderRadius: AppDimensions.borderRadiusMedium,
           ),
           backgroundColor: AppColors.darkPrimary,
@@ -339,7 +339,7 @@ abstract final class AppTheme {
             double.infinity,
             AppDimensions.buttonHeightMedium,
           ),
-          shape: RoundedRectangleBorder(
+          shape: const RoundedRectangleBorder(
             borderRadius: AppDimensions.borderRadiusMedium,
           ),
           side: const BorderSide(color: AppColors.darkOutline),
@@ -352,7 +352,7 @@ abstract final class AppTheme {
         style: TextButton.styleFrom(
           foregroundColor: AppColors.darkPrimary,
           textStyle: AppTypography.textTheme.labelLarge,
-          shape: RoundedRectangleBorder(
+          shape: const RoundedRectangleBorder(
             borderRadius: AppDimensions.borderRadiusMedium,
           ),
         ),
@@ -365,24 +365,24 @@ abstract final class AppTheme {
           horizontal: AppDimensions.spacing16,
           vertical: AppDimensions.spacing12,
         ),
-        border: OutlineInputBorder(
+        border: const OutlineInputBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
           borderSide: BorderSide.none,
         ),
-        enabledBorder: OutlineInputBorder(
+        enabledBorder: const OutlineInputBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
           borderSide: BorderSide.none,
         ),
-        focusedBorder: OutlineInputBorder(
+        focusedBorder: const OutlineInputBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
-          borderSide: const BorderSide(
+          borderSide: BorderSide(
             color: AppColors.darkPrimary,
             width: 2,
           ),
         ),
-        errorBorder: OutlineInputBorder(
+        errorBorder: const OutlineInputBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
-          borderSide: const BorderSide(color: AppColors.darkError),
+          borderSide: BorderSide(color: AppColors.darkError),
         ),
         hintStyle: AppTypography.textTheme.bodyMedium?.copyWith(
           color: AppColors.darkOnSurfaceVariant,
@@ -409,7 +409,7 @@ abstract final class AppTheme {
       chipTheme: ChipThemeData(
         backgroundColor: AppColors.darkSurfaceContainerLow,
         selectedColor: AppColors.darkPrimaryContainer,
-        shape: RoundedRectangleBorder(
+        shape: const RoundedRectangleBorder(
           borderRadius: AppDimensions.borderRadiusRound,
         ),
         side: BorderSide.none,
@@ -418,7 +418,7 @@ abstract final class AppTheme {
 
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
-        shape: RoundedRectangleBorder(
+        shape: const RoundedRectangleBorder(
           borderRadius: AppDimensions.borderRadiusMedium,
         ),
         backgroundColor: AppColors.darkInverseSurface,
@@ -427,7 +427,7 @@ abstract final class AppTheme {
         ),
       ),
 
-      dialogTheme: DialogTheme(
+      dialogTheme: const DialogThemeData(
         elevation: AppDimensions.elevationHigh,
         shape: RoundedRectangleBorder(
           borderRadius: AppDimensions.borderRadiusXLarge,

@@ -194,6 +194,7 @@ class ApiClient {
         );
 
       case DioExceptionType.unknown:
+      case DioExceptionType.transformTimeout:
         if (error.error.toString().contains('SocketException')) {
           return NetworkException(stackTrace: stackTrace);
         }

@@ -18,8 +18,8 @@ import 'package:google_fonts/google_fonts.dart';
 abstract final class AppTypography {
   /// Base [TextTheme] using the Inter font family.
   ///
-  /// Provides all Material 3 type scale roles from [displayLarge]
-  /// through [labelSmall]. Apply via [ThemeData.textTheme].
+  /// Provides all Material 3 type scale roles from `displayLarge`
+  /// through `labelSmall`. Apply via `ThemeData.textTheme`.
   static TextTheme get textTheme => TextTheme(
         displayLarge: GoogleFonts.inter(
           fontSize: 57,
@@ -125,7 +125,7 @@ abstract final class AppTypography {
         fontSize: 72,
         fontWeight: FontWeight.w700,
         letterSpacing: -1.5,
-        height: 1.0,
+        height: 1,
       );
 
   /// Coaching instruction text shown below the camera preview.
@@ -158,4 +158,73 @@ abstract final class AppTypography {
         letterSpacing: 1.5,
         height: 1.60,
       );
+
+  // ────────────────────────────────────────────
+  // Caption & Monospace
+  // ────────────────────────────────────────────
+
+  /// Caption text for timestamps, metadata, and supplementary info.
+  ///
+  /// Smaller than `bodySmall` with tighter tracking.
+  static TextStyle get caption => GoogleFonts.inter(
+        fontSize: 10,
+        fontWeight: FontWeight.w400,
+        letterSpacing: 0.4,
+        height: 1.40,
+      );
+
+  /// Monospace style for OTP fields, timers, and code displays.
+  ///
+  /// Uses JetBrains Mono for clear digit distinction.
+  static TextStyle get monospace => GoogleFonts.jetBrainsMono(
+        fontSize: 16,
+        fontWeight: FontWeight.w500,
+        letterSpacing: 2,
+        height: 1.50,
+      );
+
+  /// Large monospace style for countdown timers and big numeric displays.
+  static TextStyle get monospaceLarge => GoogleFonts.jetBrainsMono(
+        fontSize: 32,
+        fontWeight: FontWeight.w700,
+        letterSpacing: 2,
+        height: 1.20,
+      );
+
+  // ────────────────────────────────────────────
+  // Responsive Typography
+  // ────────────────────────────────────────────
+
+  /// Returns a `MediaQueryData` with a clamped `textScaler` to prevent
+  /// layout overflow while still respecting accessibility settings.
+  ///
+  /// Clamps the text scale factor between [minScale] (default 0.8)
+  /// and [maxScale] (default 1.4).
+  ///
+  /// Usage:
+  /// ```dart
+  /// MediaQuery(
+  ///   data: AppTypography.clampedTextScale(context),
+  ///   child: child,
+  /// )
+  /// ```
+  static MediaQueryData clampedTextScale(
+    BuildContext context, {
+    double minScale = 0.8,
+    double maxScale = 1.4,
+  }) {
+    final mediaQuery = MediaQuery.of(context);
+    final clampedScaler = mediaQuery.textScaler.clamp(
+      minScaleFactor: minScale,
+      maxScaleFactor: maxScale,
+    );
+    return mediaQuery.copyWith(textScaler: clampedScaler);
+  }
+
+  /// Returns `true` if the user has enabled large text
+  /// (textScaleFactor > 1.3).
+  static bool isLargeText(BuildContext context) {
+    final scale = MediaQuery.textScalerOf(context);
+    return scale.scale(1) > 1.3;
+  }
 }

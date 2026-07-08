@@ -14,15 +14,15 @@ part 'env.g.dart';
 /// 1. Copy `.env.example` to `.env`
 /// 2. Fill in the required values
 /// 3. Run `dart run build_runner build`
-@Envied(path: '.env', obfuscate: true)
+@Envied(path: '.env')
 abstract class Env {
   /// The base URL for the PosePilot backend API.
   @EnviedField(varName: 'API_BASE_URL')
-  static final String apiBaseUrl = _Env.apiBaseUrl;
+  static const String apiBaseUrl = _Env.apiBaseUrl;
 
   /// Current environment name (development, staging, production).
   @EnviedField(varName: 'ENVIRONMENT', defaultValue: 'development')
-  static final String environment = _Env.environment;
+  static const String environment = _Env.environment;
 
   /// Whether the current environment is production.
   static bool get isProduction => environment == 'production';

@@ -83,13 +83,13 @@ abstract final class AIConstants {
   // ────────────────────────────────────────────
 
   /// Minimum score required to trigger auto-capture.
-  static const double autoCapturScoreThreshold = 90.0;
+  static const double autoCapturScoreThreshold = 90;
 
   /// Maximum achievable pose score.
-  static const double maxScore = 100.0;
+  static const double maxScore = 100;
 
   /// Minimum possible pose score.
-  static const double minScore = 0.0;
+  static const double minScore = 0;
 
   // ────────────────────────────────────────────
   // Stability

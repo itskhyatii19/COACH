@@ -1,5 +1,7 @@
 // Copyright 2024 PosePilot AI. All rights reserved.
 
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import 'package:posepilot_ai/core/constants/app_dimensions.dart';
@@ -166,7 +168,8 @@ class _PulsingDotsState extends State<_PulsingDots>
     _controller = AnimationController(
       vsync: this,
       duration: const Duration(milliseconds: 1200),
-    )..repeat();
+    );
+    unawaited(_controller.repeat());
   }
 
   @override

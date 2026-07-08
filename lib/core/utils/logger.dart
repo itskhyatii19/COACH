@@ -20,7 +20,7 @@ abstract final class AppLogger {
   static const String _appName = 'PosePilot';
 
   /// Log level thresholds.
-  /// In release mode, only [Level.warning] and above are logged.
+  /// In release mode, only `Level.warning` and above are logged.
   static const int _debugLevel = 0;
   static const int _infoLevel = 500;
   static const int _warningLevel = 900;

@@ -3,7 +3,7 @@
 /// Form validators and input validation utilities.
 ///
 /// All validators return `null` if valid, or an error string if invalid.
-/// Compatible with Flutter's [TextFormField.validator].
+/// Compatible with Flutter's `TextFormField.validator`.
 abstract final class Validators {
   /// Validates that the value is not null or empty.
   static String? required(String? value, {String fieldName = 'This field'}) {

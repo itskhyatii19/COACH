@@ -206,4 +206,130 @@ abstract final class AppDimensions {
     final width = MediaQuery.sizeOf(context).width;
     return width >= breakpointMobile && width < breakpointDesktop;
   }
+
+  // ────────────────────────────────────────────
+  // Shadow System
+  // ────────────────────────────────────────────
+
+  /// Subtle shadow for cards at rest.
+  static const List<BoxShadow> shadowSmall = [
+    BoxShadow(
+      color: Color(0x0A000000),
+      blurRadius: 4,
+      offset: Offset(0, 1),
+    ),
+  ];
+
+  /// Medium shadow for elevated cards and dropdowns.
+  static const List<BoxShadow> shadowMedium = [
+    BoxShadow(
+      color: Color(0x0F000000),
+      blurRadius: 8,
+      offset: Offset(0, 2),
+    ),
+    BoxShadow(
+      color: Color(0x05000000),
+      blurRadius: 4,
+      offset: Offset(0, 1),
+    ),
+  ];
+
+  /// Large shadow for floating elements, FABs, modals.
+  static const List<BoxShadow> shadowLarge = [
+    BoxShadow(
+      color: Color(0x14000000),
+      blurRadius: 16,
+      offset: Offset(0, 4),
+    ),
+    BoxShadow(
+      color: Color(0x0A000000),
+      blurRadius: 8,
+      offset: Offset(0, 2),
+    ),
+  ];
+
+  /// Extra-large shadow for dialogs and popovers.
+  static const List<BoxShadow> shadowXLarge = [
+    BoxShadow(
+      color: Color(0x1A000000),
+      blurRadius: 24,
+      offset: Offset(0, 8),
+    ),
+    BoxShadow(
+      color: Color(0x0F000000),
+      blurRadius: 12,
+      offset: Offset(0, 4),
+    ),
+  ];
+
+  // ────────────────────────────────────────────
+  // Avatar Sizes
+  // ────────────────────────────────────────────
+
+  /// Extra-small avatar — 24px, for inline mentions.
+  static const double avatarXSmall = 24;
+
+  /// Small avatar — 32px, for list items.
+  static const double avatarSmall = 32;
+
+  /// Medium avatar — 40px, for cards and comments.
+  static const double avatarMedium = 40;
+
+  /// Large avatar — 56px, for profile headers.
+  static const double avatarLarge = 56;
+
+  /// Extra-large avatar — 80px, for profile pages.
+  static const double avatarXLarge = 80;
+
+  /// Hero avatar — 120px, for onboarding and profile edit.
+  static const double avatarHero = 120;
+
+  // ────────────────────────────────────────────
+  // Minimum Touch Targets (Accessibility)
+  // ────────────────────────────────────────────
+
+  /// Minimum interactive touch target — 48px (WCAG 2.5.5).
+  static const double touchTargetMin = 48;
+
+  /// Comfortable touch target — 56px.
+  static const double touchTargetComfortable = 56;
+
+  // ────────────────────────────────────────────
+  // Animation Curves
+  // ────────────────────────────────────────────
+
+  /// Standard curve for most transitions.
+  static const Curve curveStandard = Curves.easeInOutCubic;
+
+  /// Deceleration curve for entering elements.
+  static const Curve curveDecelerate = Curves.easeOut;
+
+  /// Acceleration curve for exiting elements.
+  static const Curve curveAccelerate = Curves.easeIn;
+
+  /// Emphasized curve for hero transitions.
+  static const Curve curveEmphasized = Curves.easeInOutCubicEmphasized;
+
+  /// Bounce curve for playful micro-interactions.
+  static const Curve curveBounce = Curves.elasticOut;
+
+  /// Spring curve for natural-feeling animations.
+  static const Curve curveSpring = Curves.easeOutBack;
+
+  // ────────────────────────────────────────────
+  // Screen Padding (Additional Presets)
+  // ────────────────────────────────────────────
+
+  /// Compact screen padding — 12px per side.
+  static const screenPaddingCompact =
+      EdgeInsets.symmetric(horizontal: spacing12);
+
+  /// Vertical section padding — 24px top/bottom.
+  static const sectionPadding = EdgeInsets.symmetric(vertical: spacing24);
+
+  /// Card content padding — 16px all sides.
+  static const cardPadding = EdgeInsets.all(spacing16);
+
+  /// Card content padding compact — 12px all sides.
+  static const cardPaddingCompact = EdgeInsets.all(spacing12);
 }
