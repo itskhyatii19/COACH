@@ -29,7 +29,6 @@ class PosePilotApp extends ConsumerWidget {
       // ── Theming ──
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
-      themeMode: ThemeMode.system,
 
       // ── Navigation ──
       routerConfig: router,

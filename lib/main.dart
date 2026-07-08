@@ -20,7 +20,7 @@ import 'package:posepilot_ai/core/utils/logger.dart';
 /// 5. Global error handling setup
 /// 6. App launch within [ProviderScope]
 void main() {
-  runZonedGuarded(
+  final future = runZonedGuarded(
     () async {
       // Ensure Flutter bindings are initialized.
       WidgetsFlutterBinding.ensureInitialized();
@@ -69,4 +69,7 @@ void main() {
       );
     },
   );
+  if (future != null) {
+    unawaited(future);
+  }
 }

@@ -1,18 +1,17 @@
 // Copyright 2024 PosePilot AI. All rights reserved.
 
 import 'package:connectivity_plus/connectivity_plus.dart';
-import 'package:riverpod_annotation/riverpod_annotation.dart';
-
 import 'package:posepilot_ai/core/env/env.dart';
 import 'package:posepilot_ai/core/network/api_client.dart';
 import 'package:posepilot_ai/core/network/auth_interceptor.dart';
 import 'package:posepilot_ai/core/network/network_info.dart';
+import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 part 'providers.g.dart';
 
 /// Provides the [NetworkInfo] instance for connectivity checks.
 @Riverpod(keepAlive: true)
-NetworkInfo networkInfo(NetworkInfoRef ref) {
+NetworkInfo networkInfo(Ref ref) {
   return NetworkInfoImpl(connectivity: Connectivity());
 }
 
@@ -21,7 +20,7 @@ NetworkInfo networkInfo(NetworkInfoRef ref) {
 /// The token provider currently returns null (no auth implemented yet).
 /// This will be connected to Firebase Auth in milestone 5.
 @Riverpod(keepAlive: true)
-AuthInterceptor authInterceptor(AuthInterceptorRef ref) {
+AuthInterceptor authInterceptor(Ref ref) {
   return AuthInterceptor(
     tokenProvider: () async {
       // Will be replaced with:
@@ -34,7 +33,7 @@ AuthInterceptor authInterceptor(AuthInterceptorRef ref) {
 
 /// Provides the [ApiClient] for making HTTP requests to the backend.
 @Riverpod(keepAlive: true)
-ApiClient apiClient(ApiClientRef ref) {
+ApiClient apiClient(Ref ref) {
   final interceptor = ref.watch(authInterceptorProvider);
   return ApiClient(
     baseUrl: Env.apiBaseUrl,
@@ -44,8 +43,6 @@ ApiClient apiClient(ApiClientRef ref) {
 
 /// Stream of connectivity changes for offline-awareness.
 @riverpod
-Stream<List<ConnectivityResult>> connectivityStream(
-  ConnectivityStreamRef ref,
-) {
+Stream<List<ConnectivityResult>> connectivityStream(Ref ref) {
   return Connectivity().onConnectivityChanged;
 }

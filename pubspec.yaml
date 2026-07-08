@@ -16,67 +16,67 @@ dependencies:
     sdk: flutter
 
   # ── State Management ──
-  flutter_riverpod: ^2.6.1
-  riverpod_annotation: ^2.6.1
+  flutter_riverpod: any
+  riverpod_annotation: any
 
   # ── Navigation ──
-  go_router: ^14.8.1
+  go_router: any
 
   # ── Immutable Models & Serialization ──
-  freezed_annotation: ^2.4.4
-  json_annotation: ^4.9.0
+  freezed_annotation: any
+  json_annotation: any
 
   # ── Networking ──
-  dio: ^5.7.0
+  dio: any
 
   # ── Environment Configuration ──
-  envied: ^0.5.4+1
+  envied: any
 
-  # ── Firebase ──
-  firebase_core: ^3.12.1
-  firebase_auth: ^5.5.1
-  firebase_storage: ^12.4.1
+  # ── Firebase (activate after configuring google-services.json) ──
+  # firebase_core: any
+  # firebase_auth: any
+  # firebase_storage: any
 
-  # ── Camera ──
-  camera: ^0.11.0+2
+  # ── Camera (activate when camera feature is built) ──
+  # camera: any
 
-  # ── AI / Computer Vision ──
-  google_mlkit_pose_detection: ^0.12.0
-  google_mlkit_face_detection: ^0.12.0
-  tflite_flutter: ^0.11.0
+  # ── AI / Computer Vision (activate when AI pipeline is built) ──
+  # google_mlkit_pose_detection: any
+  # google_mlkit_face_detection: any
+  # tflite_flutter: any
 
-  # ── Text-to-Speech ──
-  flutter_tts: ^4.2.0
+  # ── Text-to-Speech (activate when coaching voice is built) ──
+  # flutter_tts: any
 
   # ── Local Storage ──
-  hive: ^4.0.0
+  hive: ^2.2.3
   hive_flutter: ^1.1.0
 
   # ── Connectivity ──
-  connectivity_plus: ^6.1.4
+  connectivity_plus: any
 
   # ── Permissions ──
-  permission_handler: ^11.4.0
+  permission_handler: any
 
   # ── File System ──
-  path_provider: ^2.1.5
+  path_provider: any
 
   # ── Typography ──
-  google_fonts: ^6.2.1
+  google_fonts: any
 
   # ── Animations ──
-  lottie: ^3.3.1
-  flutter_animate: ^4.5.2
+  lottie: any
+  flutter_animate: any
 
   # ── Image Caching ──
-  cached_network_image: ^3.4.1
+  cached_network_image: any
 
   # ── Charts ──
-  fl_chart: ^0.70.2
+  fl_chart: any
 
   # ── Device Info ──
-  device_info_plus: ^11.3.3
-  battery_plus: ^6.2.1
+  device_info_plus: any
+  battery_plus: any
 
 # ════════════════════════════════════════════════════════════════
 # DEV DEPENDENCIES
@@ -87,18 +87,18 @@ dev_dependencies:
     sdk: flutter
 
   # ── Linting ──
-  very_good_analysis: ^6.0.0
+  very_good_analysis: any
 
   # ── Code Generation ──
-  build_runner: ^2.4.14
-  riverpod_generator: ^2.6.3
-  freezed: ^2.5.8
-  json_serializable: ^6.9.4
-  envied_generator: ^0.5.4+1
-  riverpod_lint: ^2.6.3
+  build_runner: any
+  riverpod_generator: any
+  freezed: any
+  json_serializable: any
+  envied_generator: any
+  riverpod_lint: any
 
   # ── Testing ──
-  mocktail: ^1.0.4
+  mocktail: any
 
 # ════════════════════════════════════════════════════════════════
 # FLUTTER CONFIGURATION
@@ -108,8 +108,4 @@ flutter:
   uses-material-design: true
 
   assets:
-    - assets/models/
-    - assets/images/
-    - assets/animations/
-    - assets/coach_templates/
     - .env
