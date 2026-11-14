@@ -133,7 +133,7 @@ dart run build_runner watch --delete-conflicting-outputs
 | Error | `#EF4444` | `#FCA5A5` |
 | Surface | `#FAFAFC` | `#1E1E2E` |
 
-### Scoring Colors
+### Scoring Colors 
 
 | Score Range | Color | Meaning |
 |---|---|---|
